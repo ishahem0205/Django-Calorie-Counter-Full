@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>{{title}}</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+        {{form_data.as_p}}
+
+  <button type="submit" class="btn btn-success w-100">{{btn}}</button>
+</form> 
+
+
+</body>
+</html>
+
